@@ -29,6 +29,5 @@ I've been working as a full stack developer for 5+years.
 
 <a href="https://github.com/SowmyaAnbu" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SowmyaAnbu&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
-<b>My Commit Graph</b>
 
-<a href="https://github.com/SowmyaAnbu"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SowmyaAnbu&bg_color=1c1917&color=ffffff&line=0891b2&point=0891b2&area=true&area_color=0891b2&hide_border=true" alt="SowmyaAnbu's commit graph" /></a>
+<a href="https://github.com/SowmyaAnbu"><img src="https://github-readme-activity-graph.vercel.app/graph?username=SowmyaAnbu&bg_color=1c1917&color=ffffff&line=0891b2&point=0891b2&area=true&area_color=0891b2&hide_border=true" alt="GitHub commits graph" /></a>
